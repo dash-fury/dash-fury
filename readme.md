@@ -4,8 +4,6 @@ I'm 15 years old at the moment.
 
 I'm a full-stack engineer.
 
-Httyd superfan.
-
 I often archive stuff here, it may or not be public.
 
 # Softwares
