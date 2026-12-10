@@ -1,4 +1,4 @@
-Hi, I'm Hiccup.
+Hi, I'm Dash!
 
 I'm 15 years old at the moment.
 
