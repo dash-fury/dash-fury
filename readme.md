@@ -7,13 +7,17 @@ I'm a full-stack engineer.
 I often archive stuff here, it may or not be public.
 
 # Softwares
-[![Unity](https://skillicons.dev/icons?i=unity)](https://unity.com)
-[![Visual Studio](https://skillicons.dev/icons?i=visualstudio)](https://visualstudio.microsoft.com)
-[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com)
+[![Unity](https://skillicons.dev)](https://unity.com)
+[![Visual Studio](https://skillicons.dev)](https://microsoft.com)
+[![MongoDB](https://skillicons.dev)](https://mongodb.com)
 
 # Languages
-[![C#](https://skillicons.dev/icons?i=cs)](https://learn.microsoft.com/de-de/dotnet/csharp/)
-[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
-[![Lua](https://skillicons.dev/icons?i=lua)](https://www.lua.org/)
-[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Rust](https://skillicons.dev/icons?i=rust)](https://rust-lang.org)
+[![C#](https://skillicons.dev)](https://microsoft.com)
+[![C++](https://skillicons.dev)](https://isocpp.org)
+[![Lua](https://skillicons.dev)](https://lua.org)
+[![JavaScript](https://skillicons.dev)](https://mozilla.org)
+[![Rust](https://skillicons.dev)](https://rust-lang.org)
+
+# Markup & Styling
+[![HTML](https://skillicons.dev)](https://mozilla.org)
+[![CSS](https://skillicons.dev)](https://mozilla.org)
